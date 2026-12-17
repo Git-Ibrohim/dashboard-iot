@@ -82,14 +82,3 @@ Sistem ini dirancang untuk memisahkan penyedia data (*backend*) dan antarmuka vi
 
 4. **Otomatisasi Interval**
    `ambilData()` dipanggil sekali saat halaman pertama kali dibuka, kemudian dijadwalkan berjalan berulang setiap 5.000 ms (5 detik) menggunakan `setInterval(ambilData, 5000)`.
-
----
-
-## Struktur Folder
-
-```text
-dashboard-iot/
-├── api_sensor.php      # Endpoint API JSON (data simulasi sensor)
-├── index.html          # Antarmuka dashboard, Fetch API, dan konfigurasi Chart.js
-├── dashboard-iot.png   # Screenshot tampilan dashboard
-└── README.md           # Dokumentasi proyek
